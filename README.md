@@ -1,6 +1,7 @@
 # XÂY DỰNG ONNXRUNTIME YOLO-OBB  
 ![ultralytics: https://docs.ultralytics.com/vi/tasks/obb/](images/image.png)  
 # MỤC TIÊU XÂY DỰNG  
+![](images/yolo_onnxruntime_implement.jpg)  
 Tối ưu bộ nhớ chương trình dự đoán sử dụng mô hình YOLO nhưng không sử dụng thư viện ultralytics (~2GB)  
 # CÁC CHỨC NĂNG XÂY DỰNG  
 Xây dựng tiền xử lý dữ liệu đầu vào cho mô hình YOLO  
